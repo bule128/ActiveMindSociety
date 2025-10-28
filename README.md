@@ -1,0 +1,2 @@
+# ActiveMindSociety
+AMS NGO organisation
